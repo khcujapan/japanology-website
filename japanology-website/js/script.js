@@ -64,7 +64,7 @@
 })();
 
 // 학생회 인스타그램 계정 연결: 실제 계정 주소를 입력하면 버튼이 자동 활성화됩니다.
-const STUDENT_COUNCIL_INSTAGRAM_URL = '';
+const STUDENT_COUNCIL_INSTAGRAM_URL = 'https://www.instagram.com/khcu_japan/';
 const studentCouncilLink = document.getElementById('studentCouncilInstagram');
 if (studentCouncilLink && STUDENT_COUNCIL_INSTAGRAM_URL.trim()) {
   studentCouncilLink.href = STUDENT_COUNCIL_INSTAGRAM_URL.trim();
