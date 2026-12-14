@@ -62,3 +62,16 @@
     });
   });
 })();
+
+// 학생회 인스타그램 계정 연결: 실제 계정 주소를 입력하면 버튼이 자동 활성화됩니다.
+const STUDENT_COUNCIL_INSTAGRAM_URL = '';
+const studentCouncilLink = document.getElementById('studentCouncilInstagram');
+if (studentCouncilLink && STUDENT_COUNCIL_INSTAGRAM_URL.trim()) {
+  studentCouncilLink.href = STUDENT_COUNCIL_INSTAGRAM_URL.trim();
+  studentCouncilLink.target = '_blank';
+  studentCouncilLink.rel = 'noopener noreferrer';
+  studentCouncilLink.removeAttribute('aria-disabled');
+  studentCouncilLink.removeAttribute('tabindex');
+  const note = studentCouncilLink.querySelector('span');
+  if (note) note.textContent = 'Instagram 바로가기 ↗';
+}
