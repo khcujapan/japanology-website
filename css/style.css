@@ -109,9 +109,12 @@ body{font-size:16px}
   line-height:1.9;
   letter-spacing:-.25px;
 }
-.inner-page #panel-intro .feature-card p span,
-.inner-page #panel-intro .feature-card p strong{
+.inner-page #panel-intro .feature-card p span{
   display:block;
+  word-break:keep-all;
+}
+.inner-page #panel-intro .feature-card p strong{
+  display:inline;
   word-break:keep-all;
 }
 .inner-page #panel-intro .feature-card p strong{
