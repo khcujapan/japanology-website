@@ -90,37 +90,47 @@ body{font-size:16px}
 }
 
 
-/* Department introduction: align headline hierarchy with the home hero */
+/* Department introduction: balanced headline and two-line feature copy */
 .inner-page #panel-intro .intro-copy h3{
-  font-size:clamp(48px,5.2vw,74px);
-  line-height:1.18;
-  letter-spacing:-3px;
+  font-size:clamp(34px,3.2vw,42px);
+  line-height:1.35;
+  letter-spacing:-1.8px;
   font-weight:800;
   color:var(--ink);
+  word-break:keep-all;
 }
 .inner-page #panel-intro .intro-copy h3 em{
   color:var(--red);
   font-style:normal;
 }
 .inner-page #panel-intro .feature-card p{
-  white-space:nowrap;
-  font-size:clamp(10px,.95vw,12px);
-  letter-spacing:-.35px;
+  white-space:normal;
+  font-size:12px;
+  line-height:1.9;
+  letter-spacing:-.25px;
+}
+.inner-page #panel-intro .feature-card p span,
+.inner-page #panel-intro .feature-card p strong{
+  display:block;
+  word-break:keep-all;
+}
+.inner-page #panel-intro .feature-card p strong{
+  color:#f1d99c;
 }
 @media(max-width:900px){
   .inner-page #panel-intro .intro-copy h3{
-    font-size:clamp(42px,7vw,58px);
-    letter-spacing:-2px;
+    font-size:clamp(32px,4.2vw,38px);
+    letter-spacing:-1.5px;
   }
 }
 @media(max-width:760px){
   .inner-page #panel-intro .intro-copy h3{
-    font-size:clamp(38px,9vw,48px);
-    line-height:1.2;
-    letter-spacing:-1.8px;
+    font-size:clamp(30px,7.5vw,36px);
+    line-height:1.35;
+    letter-spacing:-1.3px;
   }
   .inner-page #panel-intro .feature-card p{
-    font-size:clamp(8px,2.45vw,10px);
-    letter-spacing:-.45px;
+    font-size:11px;
+    letter-spacing:-.2px;
   }
 }
