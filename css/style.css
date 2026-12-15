@@ -387,3 +387,18 @@ body{font-size:16px}
 .home-page .home-pillar h3{font-size:clamp(23px,2.4vw,32px);font-weight:800;letter-spacing:-.035em;line-height:1.3;margin:0 0 9px;color:inherit}
 .home-page .home-pillar p{font-size:clamp(14px,1.45vw,18px);line-height:1.6;margin:0;color:inherit}
 @media(max-width:760px){.home-page .home-pillars{padding:34px 20px 0}.home-page .home-pillars h2{margin-bottom:22px}.home-page .home-pillars-grid{grid-template-columns:1fr;gap:12px}.home-page .home-pillar{min-height:150px;padding:22px 24px}.home-page .home-pillar-number{margin-bottom:10px}}
+
+/* Department specialized programs: six responsive pictogram cards */
+#panel-intro .program-redesign{background:#f8f8f7;padding:clamp(22px,4vw,42px);border-radius:12px}
+#panel-intro .program-redesign .program-heading h3{font-size:clamp(24px,3vw,36px);line-height:1.4;letter-spacing:-.04em;word-break:keep-all;color:var(--ink)}
+#panel-intro .program-redesign .program-heading h3 em{font-style:normal;color:var(--red)}
+#panel-intro .program-redesign .program-heading>p:last-child{font-size:15px;line-height:1.75;word-break:keep-all}
+#panel-intro .special-program-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+#panel-intro .special-program-card{--program-accent:#a51630;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;min-height:218px;background:white;border:1px solid var(--line);border-top:3px solid var(--program-accent);border-radius:8px;padding:22px 14px;word-break:keep-all}
+#panel-intro .special-program-card:nth-child(3n+2){--program-accent:#06336f}#panel-intro .special-program-card:nth-child(3n){--program-accent:#85703b}
+#panel-intro .special-program-number{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--program-accent)}
+#panel-intro .special-program-card svg{width:54px;height:54px;margin:17px 0;color:var(--program-accent)}
+#panel-intro .special-program-card h4{font-size:clamp(16px,1.8vw,20px);font-weight:800;color:var(--program-accent);line-height:1.45;margin:0 0 8px}
+#panel-intro .special-program-card p{font-size:14px;color:var(--muted);line-height:1.7;margin:0}
+@media(max-width:760px){#panel-intro .special-program-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#panel-intro .special-program-card{padding:17px 10px;min-height:180px}#panel-intro .special-program-card svg{width:44px;height:44px;margin:12px 0}#panel-intro .special-program-card p{font-size:13px}}
+@media(max-width:360px){#panel-intro .special-program-grid{grid-template-columns:1fr}}
