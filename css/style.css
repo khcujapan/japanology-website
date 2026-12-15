@@ -589,3 +589,19 @@ body{font-size:16px}
 /* Admission hero: right-aligned title and copy */
 #panel-admission .admission-hero-new{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
 #panel-admission .admission-hero-new>p,#panel-admission .admission-hero-new>h1{width:100%;text-align:right}
+
+/* Activities: manual photo carousels for camp and lecture */
+#panel-activities .act-carousel{min-width:0;width:100%;margin-top:2px}
+#panel-activities .act-carousel-stage{position:relative;overflow:hidden;border-radius:6px;background:#14171d}
+#panel-activities .act-slide{display:block;width:100%}
+#panel-activities .act-slide img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain}
+#panel-activities .act-carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;display:grid;place-items:center;border:1px solid #ffffff80;border-radius:50%;background:#13243bd9;color:#fff;font:32px/1 Arial,sans-serif;cursor:pointer;padding:0;z-index:2}
+#panel-activities .act-prev{left:10px}#panel-activities .act-next{right:10px}
+#panel-activities .act-carousel-arrow:hover{background:#06336f}
+#panel-activities .act-carousel-nav{display:flex;align-items:center;justify-content:center;position:relative;min-height:38px;padding:0 45px}
+#panel-activities .act-carousel-dots{display:flex;align-items:center;gap:2px}
+#panel-activities .act-dot{width:28px;height:30px;border:0;background:transparent;padding:0;display:grid;place-items:center;cursor:pointer}
+#panel-activities .act-dot:before{content:"";width:8px;height:8px;border-radius:50%;background:#c5c9cf}
+#panel-activities .act-dot.is-active:before{background:var(--act-accent);width:11px;height:11px}
+#panel-activities .act-carousel-count{position:absolute;right:0;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+#panel-activities .act-carousel button:focus-visible{outline:2px solid #b18b45;outline-offset:2px}
