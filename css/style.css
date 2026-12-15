@@ -501,3 +501,25 @@ body{font-size:16px}
  }
 }
 @media(max-width:900px){#panel-nanodegree .nano-required{margin-bottom:18px}}
+
+/* Department activities: editorial activity cards and responsive media */
+#panel-activities .panel-intro h3{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.35;letter-spacing:-.04em;word-break:keep-all}
+#panel-activities .panel-intro h3 em{font-style:normal;color:var(--red)}
+#panel-activities .act-redesign{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:32px 0}
+#panel-activities .act-section{--act-accent:#a51630;min-width:0;padding:26px;border:1px solid var(--line);border-top:3px solid var(--act-accent);border-radius:8px;background:#fff;word-break:keep-all;display:flex;flex-direction:column;gap:15px}
+#panel-activities .act-color-1{--act-accent:#06336f}#panel-activities .act-color-2{--act-accent:#85703b}
+#panel-activities .act-section-head{display:flex;align-items:center;gap:14px;color:var(--act-accent)}
+#panel-activities .act-section-head svg{width:44px;height:44px;flex-shrink:0}
+#panel-activities .act-kicker{display:block;font-size:12px;letter-spacing:.06em;font-weight:800}
+#panel-activities .act-section h4{font-size:clamp(19px,2.1vw,24px);line-height:1.4;margin:6px 0 0;color:var(--act-accent)}
+#panel-activities .act-description{font-size:15px;line-height:1.8;color:var(--muted);margin:0}
+#panel-activities .act-media{margin:0;min-width:0}
+#panel-activities .act-media video,#panel-activities .act-media img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#14171d;border-radius:5px;display:block}
+#panel-activities .act-media figcaption{font-size:13px;color:var(--muted);margin:6px 0 0}
+#panel-activities .act-video-grid{display:grid;grid-template-columns:1fr;gap:12px}
+#panel-activities .act-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:8px}
+#panel-activities .act-gallery a{flex:0 0 85%;scroll-snap-align:start;min-width:0}
+#panel-activities .act-gallery img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#14171d;border-radius:5px}
+#panel-activities .act-redesign [hidden]{display:none!important}
+#panel-activities .act-section .activity-link{color:var(--act-accent);font-weight:700;font-size:14px;align-self:flex-start;margin-top:auto;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){#panel-activities .act-redesign{grid-template-columns:1fr;gap:14px}#panel-activities .act-section{padding:20px 16px}#panel-activities .act-description{font-size:14px}}
