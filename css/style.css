@@ -605,3 +605,18 @@ body{font-size:16px}
 #panel-activities .act-dot.is-active:before{background:var(--act-accent);width:11px;height:11px}
 #panel-activities .act-carousel-count{position:absolute;right:0;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
 #panel-activities .act-carousel button:focus-visible{outline:2px solid #b18b45;outline-offset:2px}
+
+/* Activities: align camp and lecture carousel rows at desktop widths */
+@media(min-width:761px){
+#panel-activities .act-redesign>.act-section:nth-child(3),#panel-activities .act-redesign>.act-section:nth-child(4){display:grid;grid-template-rows:auto auto auto 1fr;align-content:start;align-items:start}
+#panel-activities .act-redesign>.act-section:nth-child(3) .act-section-head,#panel-activities .act-redesign>.act-section:nth-child(4) .act-section-head{min-height:calc(3.4em + 20px);align-items:flex-start}
+#panel-activities .act-redesign>.act-section:nth-child(3) .act-section-head>div,#panel-activities .act-redesign>.act-section:nth-child(4) .act-section-head>div{min-width:0}
+#panel-activities .act-redesign>.act-section:nth-child(3) .act-description,#panel-activities .act-redesign>.act-section:nth-child(4) .act-description{min-height:3.6em}
+#panel-activities .act-redesign>.act-section:nth-child(4) .activity-link{align-self:end;margin-top:0}
+}
+@supports(grid-template-rows:subgrid){
+@media(min-width:761px){
+#panel-activities .act-redesign>.act-section:nth-child(3),#panel-activities .act-redesign>.act-section:nth-child(4){grid-row:span 4;grid-template-rows:subgrid;row-gap:15px}
+#panel-activities .act-redesign>.act-section:nth-child(3) .act-section-head,#panel-activities .act-redesign>.act-section:nth-child(4) .act-section-head,#panel-activities .act-redesign>.act-section:nth-child(3) .act-description,#panel-activities .act-redesign>.act-section:nth-child(4) .act-description{min-height:0}
+}
+}
