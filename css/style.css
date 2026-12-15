@@ -402,3 +402,17 @@ body{font-size:16px}
 #panel-intro .special-program-card p{font-size:14px;color:var(--muted);line-height:1.7;margin:0}
 @media(max-width:760px){#panel-intro .special-program-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#panel-intro .special-program-card{padding:17px 10px;min-height:180px}#panel-intro .special-program-card svg{width:44px;height:44px;margin:12px 0}#panel-intro .special-program-card p{font-size:13px}}
 @media(max-width:360px){#panel-intro .special-program-grid{grid-template-columns:1fr}}
+
+/* Department core competencies: visual harmony with specialized programs */
+#panel-intro .competency-heading{margin:62px 0 26px;text-align:center}
+#panel-intro .competency-heading h3{font-size:clamp(25px,3vw,36px);line-height:1.4;letter-spacing:-.04em;font-weight:800;margin:0;color:var(--ink)}
+#panel-intro .competency-heading h3 em{font-style:normal;color:var(--red)}
+#panel-intro .competency-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0}
+#panel-intro .competency-cards .value-card{--competency-accent:#a51630;min-width:0;padding:26px 23px;border:1px solid var(--line);border-top:3px solid var(--competency-accent);border-radius:8px;background:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;word-break:keep-all;overflow-wrap:break-word}
+#panel-intro .competency-cards .value-card:nth-child(2){--competency-accent:#06336f}
+#panel-intro .competency-cards .value-card:nth-child(3){--competency-accent:#85703b}
+#panel-intro .competency-cards .card-number{font-size:13px;font-weight:800;letter-spacing:.07em;color:var(--competency-accent)}
+#panel-intro .competency-icon{width:54px;height:54px;margin:18px 0;color:var(--competency-accent);flex-shrink:0}
+#panel-intro .competency-cards h4{font-size:clamp(17px,1.8vw,21px);font-weight:800;line-height:1.45;color:var(--competency-accent);margin:0 0 12px}
+#panel-intro .competency-cards p{font-size:15px;line-height:1.8;color:var(--muted);margin:0}
+@media(max-width:760px){#panel-intro .competency-heading{margin:38px 0 20px}#panel-intro .competency-cards{grid-template-columns:1fr;gap:12px}#panel-intro .competency-cards .value-card{padding:22px 18px}#panel-intro .competency-icon{width:44px;height:44px;margin:12px 0}#panel-intro .competency-cards p{font-size:14px}}
