@@ -344,3 +344,13 @@ body{font-size:16px}
  .admission-notice{font-size:11px}
  .admission-info-links strong{font-size:15px}
 }
+
+/* Keep the admission navigation button blue on every page and in every state */
+.main-nav .nav-link.nav-admission,
+.main-nav .nav-link.nav-admission:hover,
+.main-nav .nav-link.nav-admission:focus,
+.main-nav .nav-link.nav-admission:active,
+.main-nav .nav-link.nav-admission.active{
+  background:var(--blue) !important;
+  color:#fff !important;
+}
