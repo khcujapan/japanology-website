@@ -219,3 +219,83 @@ body{font-size:16px}
   .inner-page #panel-curriculum .curriculum-highlights article>strong{font-size:15px}
   .inner-page #panel-curriculum .curriculum-highlights article>p{font-size:11px}
 }
+
+
+/* Admission page: application timeline and information links */
+.admission-page{max-width:1120px}
+.admission-hero-new{padding:48px 30px;margin-bottom:58px;background:linear-gradient(135deg,#f7f2ef,#f8f7f4)}
+.admission-hero-new h1{font-size:clamp(32px,4vw,46px);line-height:1.3;letter-spacing:-1.8px;font-weight:800;color:var(--ink);margin:0 0 10px}
+.admission-hero-new>p:last-child{font-size:15px;color:var(--muted)}
+.admission-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}
+.admission-section-heading .eyebrow{margin-bottom:8px}
+.admission-section-heading h2{font-size:28px;letter-spacing:-1px;margin:0;color:var(--ink)}
+.admission-section-heading>p{font-size:12px;line-height:1.8;color:var(--muted);margin:0;text-align:right}
+.admission-process{margin-bottom:55px}
+.process-block{border:1px solid var(--line);border-radius:17px;padding:25px 27px;background:#fff}
+.process-block+.process-block{margin-top:13px}
+.process-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}
+.process-kicker{font-size:9px;letter-spacing:1.5px;font-weight:800;color:var(--red)}
+.process-heading h3{font-size:18px;letter-spacing:-.5px;margin:3px 0 0}
+.process-date{font-size:13px;color:var(--blue);font-weight:800;white-space:nowrap}
+.process-date i{font-style:normal;color:#9ba2ae;padding:0 5px}
+.process-steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:9px;padding:0;margin:0}
+.process-steps li{position:relative;min-height:100px;padding:17px 13px;border-radius:12px;background:#f7f8fa;display:flex;flex-direction:column;justify-content:center;gap:9px}
+.process-steps li:not(:last-child):after{content:"";position:absolute;right:-6px;top:50%;width:10px;height:1px;background:#c8ced8;z-index:1}
+.process-steps li span{font-size:9px;letter-spacing:.8px;color:var(--red);font-weight:800}
+.process-steps li strong{font-size:13px;line-height:1.5;word-break:keep-all}
+.process-caption{font-size:11px;color:var(--muted)}
+.post-steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:0;margin:0}
+.post-steps li{display:flex;align-items:flex-start;gap:10px;min-width:0;padding:15px 11px;border-radius:11px;background:#f7f8fa}
+.step-number{flex:0 0 27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#f5e9eb;color:var(--red);font-size:10px;font-weight:800}
+.post-steps li div{display:flex;flex-direction:column;gap:7px;min-width:0}
+.post-steps li strong{font-size:12px;line-height:1.5;word-break:keep-all}
+.post-steps li small{font-size:10px;line-height:1.5;color:var(--blue);font-weight:700;word-break:keep-all}
+.admission-notice{font-size:11px;color:#7b8390;line-height:1.8;margin:13px 2px 0}
+.admission-more{margin-bottom:45px}
+.admission-info-links{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.admission-info-links a{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.admission-info-links a:hover{border-color:#d8c2c7;transform:translateY(-2px);box-shadow:var(--shadow)}
+.admission-info-links a span{display:flex;flex-direction:column;gap:6px}
+.admission-info-links small{font-size:9px;letter-spacing:1.3px;color:var(--red);font-weight:800}
+.admission-info-links strong{font-size:15px;color:var(--ink)}
+.admission-info-links b{font-size:23px;line-height:1;color:var(--red);font-weight:500}
+.admission-contact{margin-top:10px}
+.admission-contact h2{font-size:19px;letter-spacing:-.5px;margin:0 0 5px}
+@media(max-width:900px){
+ .process-steps,.post-steps{grid-template-columns:repeat(3,1fr)}
+ .process-steps li:not(:last-child):after{display:none}
+}
+@media(max-width:760px){
+ .admission-hero-new{padding:34px 18px;margin-bottom:42px}
+ .admission-hero-new h1{font-size:29px;letter-spacing:-1.2px}
+ .admission-hero-new>p:last-child{font-size:12px}
+ .admission-section-heading{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:17px}
+ .admission-section-heading h2{font-size:24px}
+ .admission-section-heading>p{text-align:left;font-size:11px}
+ .admission-process{margin-bottom:40px}
+ .process-block{padding:19px 15px}
+ .process-heading{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:15px}
+ .process-heading h3{font-size:17px}
+ .process-date{font-size:12px;white-space:normal}
+ .process-steps{grid-template-columns:1fr 1fr;gap:7px}
+ .process-steps li{min-height:76px;padding:13px 12px}
+ .process-steps li strong{font-size:12px}
+ .post-steps{grid-template-columns:1fr;gap:7px}
+ .post-steps li{align-items:center;padding:11px 12px}
+ .post-steps li div{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;flex:1}
+ .post-steps li strong{font-size:12px}
+ .post-steps li small{text-align:right;font-size:10px}
+ .admission-notice{font-size:10px}
+ .admission-more{margin-bottom:35px}
+ .admission-info-links{grid-template-columns:1fr;gap:8px}
+ .admission-info-links a{padding:18px}
+ .admission-info-links strong{font-size:14px}
+ .admission-contact h2{font-size:18px}
+}
+@media(max-width:390px){
+ .admission-hero-new h1{font-size:26px}
+ .process-steps{grid-template-columns:1fr}
+ .process-steps li{min-height:65px}
+ .post-steps li div{align-items:flex-start;flex-direction:column;gap:3px}
+ .post-steps li small{text-align:left}
+}
