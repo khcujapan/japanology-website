@@ -35,3 +35,37 @@
 .hero{background:var(--soft);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;max-width:1280px;margin:26px auto 0;padding:32px 48px;min-height:480px;overflow:hidden;border-radius:4px}.hero-inner.hero-copy{margin:0;padding:40px 0;max-width:none}.hero .eyebrow{color:var(--blue);opacity:1;font-size:11px;letter-spacing:1.5px}.hero h1{font-size:clamp(38px,4.5vw,64px);line-height:1.22;letter-spacing:-2.5px;color:var(--ink)}.hero h1 em{color:var(--red)}.hero-desc{color:#4d5561;font-size:15px;line-height:1.9}.hero .button{background:var(--red);color:#fff;min-height:48px}.hero-note{color:var(--blue);margin-top:36px;font-size:10px;letter-spacing:2px}.hero-visual{margin:0;min-width:0}.hero-photo{position:relative;aspect-ratio:5/4;overflow:hidden;background:linear-gradient(155deg,#e3edf5,#f7e6e7);border-radius:2px}.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}.hero-photo img[hidden]{display:none}.photo-fallback{position:absolute;inset:0;overflow:hidden}.photo-fallback:before{content:"";position:absolute;inset:15% -10% 0;background:#8297b7;clip-path:polygon(50% 3%,68% 41%,100% 82%,100% 100%,0 100%,0 84%,31% 42%)}.photo-fallback:after{content:"";position:absolute;inset:15% -10% 0;background:#fff;clip-path:polygon(50% 3%,65% 35%,57% 30%,53% 39%,48% 29%,43% 38%,37% 31%)}.photo-fallback span{position:absolute;inset:auto 0 0;height:18%;background:#e4b7c2;z-index:1}.hero-visual figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;color:var(--blue);font-weight:700;font-size:10px;letter-spacing:1.5px}.hero-visual figcaption small{font-size:10px;letter-spacing:0;font-weight:400;color:#656b76}.hero-visual figcaption a{text-decoration:underline}.quick-strip{max-width:1180px;margin:0 auto;padding:0 30px}.quick-strip>div{padding:27px 22px;border-radius:0!important}.quick-strip>div+div{border-left:1px solid var(--line)}.quick-strip strong{color:var(--blue);font-size:16px}.quick-strip span{color:#806b24;font-size:13px}.quick-strip small{font-size:12px}.home-explore{padding:62px 28px 46px}.home-explore .section-heading{margin:0}.home-explore .eyebrow{color:var(--blue)}.page-content{display:block;max-width:1120px;margin:0 auto;padding:72px 28px 90px}.site-footer{padding:34px 25px}.activity-card .activity-link{position:relative;z-index:2}.activity-card .activity-mark{pointer-events:none}.brand-logo[hidden],.footer-logo[hidden]{display:none}.mobile-only{display:none}
 @media(max-width:900px){.hero{margin:16px 16px 0;padding:26px;gap:24px}.hero h1{font-size:clamp(34px,5vw,48px)}.nav-link{padding:10px 9px}.header-inner{padding:0 20px}}
 @media(max-width:760px){.site-header{height:64px}.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:23px;margin:12px 12px 0;gap:22px}.hero-inner.hero-copy{padding:10px 0 0}.hero h1{font-size:clamp(36px,8vw,48px);letter-spacing:-1.7px}.hero-desc{font-size:14px;margin:16px 0 22px}.hero .eyebrow{font-size:9px;letter-spacing:.8px}.hero-note{margin-top:22px;font-size:9px}.hero-photo{aspect-ratio:16/10}.quick-strip{padding:0 12px}.quick-strip>div{padding:15px 9px}.quick-strip strong{font-size:13px}.quick-strip small{font-size:10px}.home-explore{padding:44px 20px 46px}.page-content{padding:40px 18px 55px}.site-footer{padding:30px 20px}.desktop-only{display:none}.hero-visual figcaption{flex-wrap:wrap}.main-nav{top:64px}.nano-program-grid{grid-template-columns:1fr}}
+
+
+/* Typography refinement: slightly larger text while preserving the existing layout */
+body{font-size:16px}
+.brand-copy strong,.nav-link,.button,.quick-strip strong,
+.section-heading>p:last-child,.panel-intro>p:last-child,
+.intro-copy>p:not(.eyebrow),.feature-card p,.stat-row strong,
+.value-card h4,.value-card p,.filter-chip,.course-card h4,
+.course-card p,.nano-hero p:last-child,.nano-grid h4,.nano-grid p,
+.notice-box strong,.notice-box p,.activity-card h4,.activity-card p,
+.activity-link,.activity-cta strong,.activity-cta p,.text-link,
+.admission-hero p:last-child,.admission-grid h4,.admission-grid p,
+.contact-card h4,.contact-card p:not(.eyebrow),.contact-details a strong,
+.contact-details a span,.contact-details small,.footer-brand strong,
+.footer-info,.footer-inner>p{font-size:calc(100% + 1px)}
+.eyebrow,.quick-strip span,.quick-strip small,.card-number,.course-tag,
+.feature-top,.stat-row span,.fine-print,.activity-card>span:first-child,
+.admission-num,.footer-brand small,.footer-inner>small{font-size:calc(100% + .5px)}
+.hero h1,.section-heading h2,.intro-copy h3,.panel-intro h3,
+.nano-hero h3,.admission-hero h3,.closing-banner h2{font-size:1.03em}
+@media(max-width:760px){
+ .brand-copy strong,.nav-link,.button,.quick-strip strong,
+ .quick-strip small,.section-heading>p:last-child,
+ .panel-intro>p:last-child,.intro-copy>p:not(.eyebrow),
+ .value-card h4,.value-card p,.course-card h4,.course-card p,
+ .nano-hero p:last-child,.nano-grid h4,.nano-grid p,
+ .activity-card h4,.activity-card p,.activity-link,
+ .admission-hero p:last-child,.admission-grid h4,.admission-grid p,
+ .contact-card h4,.contact-card p:not(.eyebrow),
+ .contact-details a strong,.contact-details a span,.contact-details small,
+ .footer-info,.footer-inner>p{font-size:calc(100% + .75px)}
+ .hero h1,.section-heading h2,.intro-copy h3,.panel-intro h3,
+ .nano-hero h3,.admission-hero h3,.closing-banner h2{font-size:1.02em}
+}
