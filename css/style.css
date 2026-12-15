@@ -523,3 +523,23 @@ body{font-size:16px}
 #panel-activities .act-redesign [hidden]{display:none!important}
 #panel-activities .act-section .activity-link{color:var(--act-accent);font-weight:700;font-size:14px;align-self:flex-start;margin-top:auto;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){#panel-activities .act-redesign{grid-template-columns:1fr;gap:14px}#panel-activities .act-section{padding:20px 16px}#panel-activities .act-description{font-size:14px}}
+
+/* Activities: native illustrations fill the two sparse cards without fake play controls */
+#panel-activities .act-infographic{position:relative;overflow:hidden;background:#faf7f1;border:1px solid #e9e1d1;border-radius:7px;padding:20px 16px;display:flex;flex-direction:column;gap:13px;justify-content:center;min-width:0}
+#panel-activities .act-study-info{flex:1;text-align:center;background:linear-gradient(155deg,#fbf5f2,#faf8f3);padding-bottom:0}
+#panel-activities .act-info-eyebrow{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--act-accent);margin:0}
+#panel-activities .act-infographic h5{font-size:clamp(20px,2.2vw,25px);font-weight:800;line-height:1.4;color:var(--act-accent);margin:0;word-break:keep-all}
+#panel-activities .act-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#panel-activities .act-info-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+#panel-activities .act-info-tile{--tile:#a51630;background:#fff;border:1px solid #e8e3d9;border-radius:6px;padding:15px 8px;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:7px;text-align:center;min-width:0}
+#panel-activities .act-info-tile:nth-child(2){--tile:#06336f}
+#panel-activities .act-info-tile:nth-child(3){--tile:#85703b}
+#panel-activities .act-info-tile:nth-child(4){--tile:#a51630}
+#panel-activities .act-info-tile svg{width:35px;height:35px;color:var(--tile)}
+#panel-activities .act-info-tile strong{font-size:15px;font-weight:800;color:var(--tile);line-height:1.45}
+#panel-activities .act-info-tile small{font-size:12px;line-height:1.5;color:var(--muted);word-break:keep-all}
+#panel-activities .act-landscape{display:block;width:calc(100% + 32px);height:clamp(75px,10vw,130px);margin:0 -16px}
+#panel-activities .act-webzine-info{flex:1;background:#f8f6f0;text-align:center}
+#panel-activities .act-webzine-info .act-info-tile{padding:18px 8px}
+#panel-activities .act-info-caption{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+@media(max-width:400px){#panel-activities .act-info-three{grid-template-columns:1fr}#panel-activities .act-info-three .act-info-tile{padding:10px}}
