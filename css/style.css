@@ -620,3 +620,11 @@ body{font-size:16px}
 #panel-activities .act-redesign>.act-section:nth-child(3) .act-section-head,#panel-activities .act-redesign>.act-section:nth-child(4) .act-section-head,#panel-activities .act-redesign>.act-section:nth-child(3) .act-description,#panel-activities .act-redesign>.act-section:nth-child(4) .act-description{min-height:0}
 }
 }
+
+/* Final review: webzine pictogram balance and responsive carousel controls */
+#panel-activities .act-webzine-info .act-info-tile{min-height:108px;padding:18px 10px;gap:10px}
+#panel-activities .act-webzine-info .act-info-tile svg{width:44px;height:44px}
+#panel-activities .act-webzine-info .act-info-tile strong{font-size:clamp(16px,1.7vw,19px)}
+#panel-activities .act-carousel-nav{padding-inline:40px}
+#panel-activities .act-carousel-dots{min-width:0;gap:0}
+@media(max-width:400px){#panel-activities .act-carousel-nav{padding-inline:32px}#panel-activities .act-dot{width:24px}#panel-activities .act-webzine-info .act-info-tile{min-height:96px;padding:12px 6px}#panel-activities .act-webzine-info .act-info-tile svg{width:36px;height:36px}}
