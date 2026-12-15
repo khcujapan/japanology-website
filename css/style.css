@@ -477,3 +477,27 @@ body{font-size:16px}
 @supports not (grid-template-rows:subgrid){#panel-nanodegree .nano-program-detail{display:flex;flex-direction:column}#panel-nanodegree .nano-program-detail .nano-description{min-height:110px}#panel-nanodegree .nano-focus{min-height:120px}#panel-nanodegree .nano-course-list{display:block}}
 @media(max-width:900px){#panel-nanodegree .nano-program-grid-detail{grid-template-columns:1fr;gap:16px}#panel-nanodegree .nano-program-detail{display:flex;flex-direction:column;grid-row:auto;padding:24px}#panel-nanodegree .nano-course-list{display:block;grid-row:auto}#panel-nanodegree .nano-program-detail .nano-description,#panel-nanodegree .nano-focus{min-height:0}}
 @media(max-width:480px){#panel-nanodegree .nano-hero{padding:24px 18px}#panel-nanodegree .nano-symbol{display:none}#panel-nanodegree .nano-hero p:last-child{font-size:14px}#panel-nanodegree .nano-program-detail{padding:20px 16px}}
+
+/* Nanodegree: synchronized section rows and fully visible course lists */
+@media(min-width:901px){
+ #panel-nanodegree .nano-program-grid-detail{grid-template-rows:repeat(8,auto);row-gap:0;column-gap:14px}
+ #panel-nanodegree .nano-program-detail{grid-row:span 8;grid-template-rows:subgrid;align-items:start}
+ #panel-nanodegree .nano-focus{align-self:stretch}
+ #panel-nanodegree .nano-course-list{display:flex;flex-direction:column;grid-row:auto;align-self:stretch}
+ #panel-nanodegree .nano-required ol{flex:1;display:grid;grid-template-rows:repeat(3,1fr)}
+ #panel-nanodegree .nano-required li{align-items:center}
+ #panel-nanodegree .nano-elective ol{flex:1;display:grid;grid-template-rows:repeat(6,1fr)}
+}
+#panel-nanodegree .nano-course-list h5{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#panel-nanodegree .nano-course-list ol{margin:0 0 18px}
+#panel-nanodegree .nano-elective ol{margin-bottom:0}
+#panel-nanodegree .nano-course-list li{min-width:0;overflow-wrap:anywhere}
+#panel-nanodegree .nano-course-list li span{min-width:0}
+#panel-nanodegree .nano-required li span{font-weight:600}
+@supports not (grid-template-rows:subgrid){
+ @media(min-width:901px){
+ #panel-nanodegree .nano-program-detail{display:grid;grid-row:auto;grid-template-rows:28px 114px 40px 45px minmax(128px,auto) minmax(142px,auto) minmax(220px,auto) auto}
+ #panel-nanodegree .nano-program-grid-detail{grid-template-rows:auto}
+ }
+}
+@media(max-width:900px){#panel-nanodegree .nano-required{margin-bottom:18px}}
