@@ -193,3 +193,29 @@ body{font-size:16px}
     font-size:11px;
   }
 }
+
+
+/* Stronger emphasis for the three 2027 curriculum highlights */
+.inner-page #panel-curriculum .curriculum-highlights article>span{
+  font-size:13px;
+  font-weight:800;
+  color:var(--red);
+  letter-spacing:.3px;
+}
+.inner-page #panel-curriculum .curriculum-highlights article>strong{
+  display:block;
+  font-size:16px;
+  line-height:1.55;
+  font-weight:800;
+  color:var(--blue);
+  letter-spacing:-.35px;
+}
+.inner-page #panel-curriculum .curriculum-highlights article>p{
+  font-size:12px;
+  line-height:1.85;
+}
+@media(max-width:760px){
+  .inner-page #panel-curriculum .curriculum-highlights article>span{font-size:12px}
+  .inner-page #panel-curriculum .curriculum-highlights article>strong{font-size:15px}
+  .inner-page #panel-curriculum .curriculum-highlights article>p{font-size:11px}
+}
