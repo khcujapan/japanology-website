@@ -362,3 +362,16 @@ body{font-size:16px}
 @media(max-width:760px){
   .closing-banner h2{font-size:25px}
 }
+
+/* Footer department slogan */
+.footer-brand .footer-slogan{
+  margin-top:5px;
+  color:#e4cb8d;
+  font-size:11px;
+  font-style:normal;
+  font-weight:700;
+  letter-spacing:-.2px;
+}
+@media(max-width:760px){
+  .footer-brand .footer-slogan{font-size:10px}
+}
