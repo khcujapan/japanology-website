@@ -69,3 +69,22 @@ body{font-size:16px}
  .hero h1,.section-heading h2,.intro-copy h3,.panel-intro h3,
  .nano-hero h3,.admission-hero h3,.closing-banner h2{font-size:1.02em}
 }
+
+
+/* Home hero headline: stronger visual hierarchy and quick readability */
+.home-page .hero h1{
+  font-size:clamp(48px,5.2vw,74px);
+  line-height:1.18;
+  letter-spacing:-3px;
+  font-weight:800;
+}
+@media(max-width:760px){
+  .home-page .hero h1{
+    font-size:clamp(42px,10vw,54px);
+    line-height:1.2;
+    letter-spacing:-2px;
+  }
+}
+@media(max-width:390px){
+  .home-page .hero h1{font-size:42px}
+}
