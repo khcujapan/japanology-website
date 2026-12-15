@@ -354,3 +354,11 @@ body{font-size:16px}
   background:var(--blue) !important;
   color:#fff !important;
 }
+
+/* Slightly enlarge the closing message consistently across all inner pages */
+.closing-banner h2{
+  font-size:31px;
+}
+@media(max-width:760px){
+  .closing-banner h2{font-size:25px}
+}
