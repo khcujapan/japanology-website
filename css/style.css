@@ -416,3 +416,29 @@ body{font-size:16px}
 #panel-intro .competency-cards h4{font-size:clamp(17px,1.8vw,21px);font-weight:800;line-height:1.45;color:var(--competency-accent);margin:0 0 12px}
 #panel-intro .competency-cards p{font-size:15px;line-height:1.8;color:var(--muted);margin:0}
 @media(max-width:760px){#panel-intro .competency-heading{margin:38px 0 20px}#panel-intro .competency-cards{grid-template-columns:1fr;gap:12px}#panel-intro .competency-cards .value-card{padding:22px 18px}#panel-intro .competency-icon{width:44px;height:44px;margin:12px 0}#panel-intro .competency-cards p{font-size:14px}}
+
+/* Curriculum: department-wide visual identity */
+#panel-curriculum .curriculum-highlights{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:32px 0 38px}
+#panel-curriculum .curriculum-highlights article{--curr-accent:#a51630;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border:1px solid var(--line);border-top:3px solid var(--curr-accent);border-radius:8px;padding:26px 22px;word-break:keep-all;overflow-wrap:anywhere}
+#panel-curriculum .curriculum-highlights article:nth-child(2){--curr-accent:#06336f}
+#panel-curriculum .curriculum-highlights article:nth-child(3){--curr-accent:#85703b}
+.inner-page #panel-curriculum .curriculum-highlights article>span{font-size:14px;color:var(--curr-accent);margin:0;font-weight:800;letter-spacing:.06em}
+.inner-page #panel-curriculum .curriculum-highlights article>span::before{content:none}
+#panel-curriculum .curriculum-highlight-icon{width:54px;height:54px;color:var(--curr-accent);margin:18px 0;flex-shrink:0}
+.inner-page #panel-curriculum .curriculum-highlights article>strong{font-size:clamp(17px,1.7vw,20px);font-weight:800;color:var(--curr-accent);line-height:1.5;margin:0 0 10px}
+.inner-page #panel-curriculum .curriculum-highlights article>p{font-size:15px;line-height:1.8;margin:0;color:var(--muted)}
+#panel-curriculum .course-grid{gap:14px}
+#panel-curriculum .course-card{--curr-accent:#a51630;--curr-tint:#f9eef0;min-width:0;min-height:190px;border:1px solid var(--line);border-top:3px solid var(--curr-accent);border-radius:8px;padding:23px 20px;word-break:keep-all;overflow-wrap:anywhere;background:#fff}
+#panel-curriculum .course-card[data-category="culture"]{--curr-accent:#06336f;--curr-tint:#eef3fa}
+#panel-curriculum .course-card[data-category="society"]{--curr-accent:#85703b;--curr-tint:#f6f2e8}
+#panel-curriculum .course-tag{display:inline-block;max-width:100%;white-space:normal;background:var(--curr-tint);color:var(--curr-accent);font-size:13px;font-weight:700;line-height:1.5;border-radius:4px;padding:5px 9px}
+#panel-curriculum .course-card h4{font-size:18px;line-height:1.5;font-weight:800;color:var(--curr-accent);margin:14px 0 8px}
+#panel-curriculum .course-card p{font-size:14px;line-height:1.8;margin:0}
+#panel-curriculum .filter-chip{font-size:14px;font-weight:700;min-height:40px}
+#panel-curriculum .filter-chip[data-filter="language"]{--filter-accent:#a51630}
+#panel-curriculum .filter-chip[data-filter="culture"]{--filter-accent:#06336f}
+#panel-curriculum .filter-chip[data-filter="society"]{--filter-accent:#85703b}
+#panel-curriculum .filter-chip[data-filter="all"]{--filter-accent:#06336f}
+#panel-curriculum .filter-chip.active{background:var(--filter-accent);border-color:var(--filter-accent);color:#fff}
+@media(max-width:760px){#panel-curriculum .curriculum-highlights{grid-template-columns:1fr;gap:12px;margin:24px 0 28px}#panel-curriculum .curriculum-highlights article{padding:22px 18px}#panel-curriculum .curriculum-highlight-icon{width:44px;height:44px;margin:12px 0}.inner-page #panel-curriculum .curriculum-highlights article>p{font-size:14px}#panel-curriculum .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#panel-curriculum .course-card{padding:16px 13px;min-height:0}#panel-curriculum .course-card h4{font-size:16px}#panel-curriculum .course-card p{font-size:13px}#panel-curriculum .course-tag{font-size:12px}#panel-curriculum .filter-chip{font-size:13px}}
+@media(max-width:480px){#panel-curriculum .course-grid{grid-template-columns:1fr}}
