@@ -88,3 +88,39 @@ body{font-size:16px}
 @media(max-width:390px){
   .home-page .hero h1{font-size:42px}
 }
+
+
+/* Department introduction: align headline hierarchy with the home hero */
+.inner-page #panel-intro .intro-copy h3{
+  font-size:clamp(48px,5.2vw,74px);
+  line-height:1.18;
+  letter-spacing:-3px;
+  font-weight:800;
+  color:var(--ink);
+}
+.inner-page #panel-intro .intro-copy h3 em{
+  color:var(--red);
+  font-style:normal;
+}
+.inner-page #panel-intro .feature-card p{
+  white-space:nowrap;
+  font-size:clamp(10px,.95vw,12px);
+  letter-spacing:-.35px;
+}
+@media(max-width:900px){
+  .inner-page #panel-intro .intro-copy h3{
+    font-size:clamp(42px,7vw,58px);
+    letter-spacing:-2px;
+  }
+}
+@media(max-width:760px){
+  .inner-page #panel-intro .intro-copy h3{
+    font-size:clamp(38px,9vw,48px);
+    line-height:1.2;
+    letter-spacing:-1.8px;
+  }
+  .inner-page #panel-intro .feature-card p{
+    font-size:clamp(8px,2.45vw,10px);
+    letter-spacing:-.45px;
+  }
+}
