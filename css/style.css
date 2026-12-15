@@ -299,3 +299,48 @@ body{font-size:16px}
  .post-steps li div{align-items:flex-start;flex-direction:column;gap:3px}
  .post-steps li small{text-align:left}
 }
+
+
+/* Admission page refinement: aligned section copy and gently enlarged type */
+.admission-section-heading{
+  align-items:flex-start;
+  margin-bottom:24px;
+}
+.admission-section-heading>div{display:flex;flex-direction:column;align-items:flex-start}
+.admission-section-heading h2{font-size:30px;line-height:1.4}
+.admission-section-heading .section-description{
+  margin:7px 0 0;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.75;
+  text-align:left;
+}
+.process-heading h3{font-size:19px}
+.process-date{font-size:14px}
+.process-steps li{padding:18px 14px}
+.process-steps li span{font-size:10px}
+.process-steps li strong{font-size:14px}
+.process-caption{font-size:12px}
+.post-steps li{padding:16px 12px;gap:11px}
+.step-number{flex-basis:29px;height:29px;font-size:11px}
+.post-steps li strong{font-size:13px}
+.post-steps li small{font-size:11px}
+.admission-notice{font-size:12px}
+.admission-info-links strong{font-size:16px}
+.admission-info-links small{font-size:10px}
+@media(max-width:760px){
+ .admission-section-heading{margin-bottom:18px}
+ .admission-section-heading h2{font-size:25px}
+ .admission-section-heading .section-description{font-size:12px;margin-top:5px}
+ .process-heading h3{font-size:18px}
+ .process-date{font-size:13px}
+ .process-steps li{padding:14px 12px}
+ .process-steps li span{font-size:10px}
+ .process-steps li strong{font-size:13px}
+ .process-caption{font-size:11px}
+ .post-steps li{padding:12px}
+ .post-steps li strong{font-size:13px}
+ .post-steps li small{font-size:11px}
+ .admission-notice{font-size:11px}
+ .admission-info-links strong{font-size:15px}
+}
