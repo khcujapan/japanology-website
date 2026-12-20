@@ -628,3 +628,18 @@ body{font-size:16px}
 #panel-activities .act-carousel-nav{padding-inline:40px}
 #panel-activities .act-carousel-dots{min-width:0;gap:0}
 @media(max-width:400px){#panel-activities .act-carousel-nav{padding-inline:32px}#panel-activities .act-dot{width:24px}#panel-activities .act-webzine-info .act-info-tile{min-height:96px;padding:12px 6px}#panel-activities .act-webzine-info .act-info-tile svg{width:36px;height:36px}}
+
+/* Independent E-brochure visual refresh */
+.home-page .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:34px;background:#f7f6f2;color:var(--ink);min-height:470px;padding:30px max(28px,calc((100vw - 1160px)/2));}
+.home-page .hero-inner{max-width:none;padding:58px 0 58px;z-index:2}
+.home-page .hero h1{color:#172b55}
+.home-page .hero h1 em{color:#950b2b}
+.home-page .hero-desc{color:#4f5968}
+.home-page .hero-note{color:#7c8796;margin-top:32px}
+.home-page .hero-visual{width:100%;max-width:570px;justify-self:end}
+.home-page .hero-photo{aspect-ratio:16/10;border-radius:5px;box-shadow:0 16px 42px rgba(18,39,72,.13)}
+.home-page .hero-visual figcaption{color:#253d70}
+.home-page .hero-visual figcaption small{color:#687181}
+.home-page .button-red{background:#970b2d}
+.home-page .home-pillars{padding-top:48px}
+@media(max-width:760px){.home-page .hero{grid-template-columns:1fr;gap:18px;padding:22px 20px 28px}.home-page .hero-inner{padding:32px 0 12px}.home-page .hero-visual{max-width:none}.home-page .hero-note{margin-top:22px}}
